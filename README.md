@@ -1,4 +1,4 @@
-# pm-skills
+# pm-soft-skills
 
 My take on Claude Agent Skills for Product Owners and Product Managers.
 
