@@ -1,9 +1,8 @@
 ---
-
-## name: spec-feature-ai
-
+name: spec-feature-ai
 description: Turns a one-line AI feature idea into a short spec that pins down what "good" means — a quality metric with a target, the failure cases that matter, and the human fallback — before anyone builds it. Use when someone brings you an AI feature idea and you need to spec it.
 disable-model-invocation: true
+---
 
 # Spec an AI Feature
 
